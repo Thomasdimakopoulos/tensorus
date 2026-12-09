@@ -389,8 +389,6 @@ def nexus_dashboard_content():
 # Import the shared CSS loader
 try:
     from pages.pages_shared_utils import load_css as load_shared_css
-import utils.transport
-import utils.session
 except ImportError:
     st.error("Failed to import shared CSS loader. Page styling will be incomplete.")
     def load_shared_css(): pass # Dummy function
